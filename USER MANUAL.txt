@@ -1,0 +1,16 @@
+USER MANUAL:
+
+1. You must create a .txt file with a list of all client codes and emails. The content of the file must look like the following:
+
+00001;email@email.com
+00002;email2@email.com
+00003;email3@email.com
+00004;email4@email.com
+
+Be careful with blank spaces. You must use the ";" character to separate code and email.
+
+2. You need to type your email credentials on the application.properties file. It is located in src/main/resources directory.
+
+3. You can customize the email template. It is located in resources. It is plain html so you can even ask any AI tool to customize it for you.
+
+4. I am not responsible for your use of this script. Feel free to email me if you got any questions tho.
