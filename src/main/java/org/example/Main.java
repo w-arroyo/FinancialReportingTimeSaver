@@ -26,13 +26,13 @@ public class Main {
     private static void getCustomFileDirectories(){
         do {
             directories.add(FilePickerService.getDirectory());
-        }while(UserPromptService.readUserOption("Do you wish to attach anymore custom files?")==JOptionPane.OK_OPTION);
+        }while(UserPromptService.readUserOption("Do you wish to attach any more custom files?")==JOptionPane.OK_OPTION);
     }
 
     private static void getCommonFiles(){
         do {
             commonFiles.add(FilePickerService.getPdfFile());
-        }while(UserPromptService.readUserOption("Do you wish to attach anymore common files?")==JOptionPane.OK_OPTION);
+        }while(UserPromptService.readUserOption("Do you wish to attach any more common files?")==JOptionPane.OK_OPTION);
     }
 
     private static void setCustomFilesFromDirectory(List<Path> files, Client client, Path directory){

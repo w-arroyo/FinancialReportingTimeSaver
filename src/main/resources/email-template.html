@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Email</title>
+
+    <style>
+        /* Safe inline email styling */
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 15px;
+            color: #000000;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 100%;
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .spacer {
+            height: 18px;
+        }
+        .legal-text {
+            font-size: 13px;
+            line-height: 1.45;
+            font-style: italic;
+            font-weight: bold;
+            color: #333333;
+        }
+        .blue {
+            color: #0066cc;
+        }
+        .footer {
+            margin-top: 25px;
+            font-size: 14px;
+            line-height: 1.4;
+            text-align: left;
+        }
+        .footer strong {
+            font-size: 15px;
+        }
+        img {
+            display: block;
+            margin: 12px auto;
+            max-width: 260px;
+        }
+    </style>
+</head>
+
+<body>
+<table class="container" cellpadding="0" cellspacing="0">
+    <tr>
+        <td>
+
+            <div class="spacer">Buenos días,</div>
+
+            <!-- ================= CUSTOM MESSAGE ================= -->
+            <div>
+                [[${message}]]
+            </div>
+
+            <div class="spacer">Atentamente,</div>
+
+            <div class="spacer"></div>
+            <div class="spacer"></div>
+
+
+
+        </td>
+    </tr>
+</table>
+</body>
+</html>
